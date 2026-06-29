@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="contact.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <section id="header">
+        <!-- <a href="#"><img src="logo.png" class="logo" alt="Logo" style="height: 50px;"></a> -->
+        <nav>
+            <ul class="nav">
+                <li><a href="shopping[1].html">Home</a></li>
+                <li><a href="MEN.HTML">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="addcart.html">Cart</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <div class="contact-container" id="contact">
+        <div class="contact-header">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you! Fill out the form below or get in touch using our contact details.</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h2>Our Contact Information</h2>
+                <p><strong>Address:</strong> Solapur Airport Opp</p>
+                <p><strong>Phone:</strong> 8788406756</p>
+                <p><strong>Email:</strong> fashion@gmail.com</p>
+                <p><strong>Pin Code:</strong> 413224</p>
+            </div>
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST" id="contactForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a href="#privacy">Privacy Policy</a>
+            </div>
+            <div class="footer-info">
+                <p>&copy; 2026 ShopStyle. All rights reserved.</p>
+                <p>123 Shri siddaram redimed faction collection, Solapur,413224</p>
+                <p>Email: <a href="mailto:support@shopstyle.com">shopping@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="backToTop" onclick="scrollToTop()">↑</div>
+
+    <script>
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                backToTopButton.style.display = "block";
+            } else {
+                backToTopButton.style.display = "none";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Form validation (if needed)
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (name === '' || email === '' || message === '') {
+                alert('Please fill out all fields!');
+                event.preventDefault();
+            } else {
+                alert('Thank you for contacting us!');
+            }
+        });
+    </script>
+</body>
+</html>

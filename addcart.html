@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="addcart.css">
+</head>
+<body>
+    <section id="header">
+        <!-- <a href="#"><img src="logo.png" class="logo" alt="logo"></a> -->
+        <header>
+            <nav>
+                <ul class="nav">
+                    <li><a href="shopping[1].html">Home</a></li>
+                    <li><a href="MEN.HTML">Men</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="addcart.html">Cart</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+
+    
+
+    <div>
+        <section class="product-list">
+            <h2>My Cart</h2>
+            <!-- Display Product Count -->
+    <div id="product-count">Products in Cart: <span id="cart-count">5</span></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Image</th>
+                        <th>Quantity</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="product-table-body">
+                    <tr>
+                        <td>Elegance Shirt</td>
+                        <td>&#8377;599/-</td>
+                        <td>Men's Clothing</td>
+                        <td><img src="Images/Men/shirt2.jpg.jpg" alt="Elegance Shirt"></td>
+                        <td>2</td>
+                        <td><button class="delete-btn" onclick="removeItem(this)">Remove</button></td>
+                    </tr>
+                    <tr>
+                        <td>Elegant Dress</td>
+                        <td>&#8377;599/-</td>
+                        <td>Women's Clothing</td>
+                        <td><img src="Images/Women/k.jpg.jpg" alt="Elegant Dress"></td>
+                        <td>1</td>
+                        <td><button class="delete-btn" onclick="removeItem(this)">Remove</button></td>
+                    </tr>
+                    <tr class="hidden-products">
+                        <td>Stylish Shirt</td>
+                        <td>&#8377;699/-</td>
+                        <td>Men's Clothing</td>
+                        <td><img src="Images/Men/shirt3.jpg.jpg" alt="Stylish Shirt"></td>
+                        <td>1</td>
+                        <td><button class="delete-btn" onclick="removeItem(this)">Remove</button></td>
+                    </tr>
+                    <tr class="hidden-products">
+                        <td>Design Shirt</td>
+                        <td>&#8377;799/-</td>
+                        <td>Men's Clothing</td>
+                        <td><img src="Images/Men/shirt4.jpg.jpg" alt="Design Shirt"></td>
+                        <td>1</td>
+                        <td><button class="delete-btn" onclick="removeItem(this)">Remove</button></td>
+                    </tr>
+                    <tr class="hidden-products">
+                        <td>Swip Shirt</td>
+                        <td>&#8377;999/-</td>
+                        <td>Men's Clothing</td>
+                        <td><img src="Images/Men/shirt5.jpg.jpg" alt="Swip Shirt"></td>
+                        <td>1</td>
+                        <td><button class="delete-btn" onclick="removeItem(this)">Remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="button-container">
+                <button class="btn btn-primary" onclick="bt()">Buy Now</button>
+                <button class="show-more-btn" onclick="toggleProducts()">Show More</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Function to redirect to the shipping page
+        function bt() {
+            window.location.href = "shipping.html";
+        }
+
+        // Function to remove an item from the cart and update product count
+        function removeItem(button) {
+            if (confirm("Are you sure you want to remove this item?")) {
+                const row = button.closest('tr');
+                row.classList.add('removal');
+                setTimeout(() => {
+                    row.remove();
+                    updateProductCount();
+                }, 500);
+            }
+        }
+
+        // Function to update the product count in the cart
+        function updateProductCount() {
+            const remainingProducts = document.querySelectorAll('tbody tr').length;
+            document.getElementById('cart-count').textContent = remainingProducts;
+        }
+
+        // Function to toggle visibility of additional products
+        function toggleProducts() {
+            const hiddenProducts = document.querySelectorAll('.hidden-products');
+            hiddenProducts.forEach(product => {
+                product.classList.toggle('hidden-products');
+            });
+            const showMoreButton = document.querySelector('.show-more-btn');
+            showMoreButton.innerText = showMoreButton.innerText === 'Show More' ? 'Show Less' : 'Show More';
+        }
+
+        // Update product count initially on page load
+        window.onload = updateProductCount;
+    </script>
+</body>
+</html>
