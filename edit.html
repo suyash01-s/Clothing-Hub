@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Men's Clothing - Your Shop Name</title>
+
+<style>
+    #header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+  background: #f7f7f7;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav li{
+    list-style: none;
+    padding: 0 20px;
+
+}
+.nav li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(197, 52, 101);
+}
+
+    #prodetails{
+display: flex;
+margin-top: 20px;
+}
+
+#prodetails .single-pro-image {
+    width: 50%;
+    margin-right: 50px;
+}  
+.small-img-group{
+    display: flex;
+    justify-content: space-between;
+}
+.small-img-col{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+#prodetails .single-pro-image{
+    width: 100%;
+    padding-top: 50px;
+}
+#prodetails .single-pro-image h3{
+    padding:40px 0 20px 0;
+}
+#prodetails .single-pro-image h2{
+    font-size: 26px;
+}
+#prodetails .single-pro-image select{
+    display: block;
+    padding: 5px 10px;
+margin-bottom: 10px;}
+
+#prodetails .single-pro-image input{
+    width:50px;
+    height: 47px;
+    font-size: 16px;
+    padding-left: 10px;
+    margin-right: 10px;
+}
+#prodetails .single-pro-details button{
+    background: rgb(0, 255, 115);
+    color:red;
+}
+#prodetails .single-pro-details span{
+    line-height: 25px;
+}
+.product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: center;
+        }
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+        }
+        .p{
+            text-align: center;
+        }
+
+</style>
+</head>
+<section  id="header">
+    <a href="#"><img src="logo.png" class="logo"</a>
+<header>
+    <nav>
+        <ul class="nav">
+            <li><a href="shopping[1].html">Home</a></li>
+            <li><a href="MEN.HTML">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="addcart.html">add cart</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+</header>
+</section>
+
+
+
+    <section id="prodetails" class="section-p1">
+        <div class="single-pro-image">
+            <img src="Images/Men/shirt1.jpg (2).jpg" width="100%" id="u" alt="1">
+            <div class="small-img-group">
+                <div class="small-img-col">
+                    <img src="Images/Men/shirt2.jpg.jpg" width="100%" class="sm-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/shirt3.jpg.jpg" width="100%" class="sm-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/shirt4.jpg.jpg" width="100%" class="sm-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/shirt5.jpg.jpg" width="100%" class="sm-img">
+                </div>
+            </div>
+
+
+        </div>
+        <div class="single-pro-details">
+            <h3> men fashion t-shirt</h3>
+            <h2> 599/-</h2>
+            <select>
+                <option>select size</option>
+                <option>m</option>
+                <option>s</option>
+                <option>Xl</option>
+                <option>XXL</option>
+            </select>
+           
+        
+        <form>
+            <label for="quantity">Quantity:</label><br>
+            <input type="number" id="quantity" name="quantity" min="1" max="3" required>
+            <button class="normal"><a href="Receipt.html"> Buy Now</a></button>
+          </form>
+
+        <h4>product details</h4>
+        <span>Originally an worn exclusively by men, it has become, in American English, a
+            catch-all term for a broad variety of upper-body garments and undergarments. In British English,
+            a shirt is more specifically a garment with a collar, sleeves with cuffs, and a full vertical
+            opening with buttons or snaps (North Americans would call that a "dress shirt", a specific type
+            of collared shirt). A shirt can also be worn with a necktie under the shirt collar.</span>
+        </h4>
+    </section>
+   
+    </div>
+    <h2 class="p"><b>feature product</h2></b>
+    <div>
+        <section class="product-grid">
+            <div class="product-card">
+                <img src="Images/Men/n1.jpg" alt="Dress">
+                <h2>light blue shirt</h2>
+                <p>799/-</p>
+                <button class=""><a href="Receipt.html"> Add to Cart</a></button>
+            </div>
+            <div class="product-card">
+                <img src="Images/Men/n2.jpg" alt="Blouse">
+                <h2>grey shirt </h2>
+                <p>399/-</p>
+                <button><a href="Receipt.html"> Add to Cart</a></button>
+            </div>
+            <div class="product-card">
+                <img src="Images/Men/n3.jpg" alt="Jeans">
+                <h2>White shirt</h2>
+                <p>599/-</p>
+                <button><a href="Receipt.html"> Add to Cart</a></button>
+            </div>
+        </section>
+
+
+    <footer>
+        <p>&copy; 2023 Your Shop Name. All rights reserved.</p>
+    </footer>
+    <script>
+    
+    </script>
+</body>
+
+</html>

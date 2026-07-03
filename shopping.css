@@ -9,36 +9,23 @@ body {
     line-height: 1.6;
     margin: 0;
     padding: 0;
-    background:  #ec9494; /* Light background color */
+    background: #fafafa; /* Light background color */
   }
     
 
- .hero {
-    position: relative;
+.hero {
+    background-image: url('Images/Home/homelogo.jpeg');
+    background-size: cover;
+    background-position: center;
     height: 100vh;
     width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: #f10d20;
-    overflow: hidden;
- }
-
- .hero::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('Images/Home/homelogo.jpeg');
-    background-size: cover;
-    background-position: center;
-    filter: blur(2px);
-    transform: scale(1.1);
-    z-index: -1;
- }
+    color: #ee1e1e;
+    
+}
 
 .hero h1 {
 font-style: oblique;

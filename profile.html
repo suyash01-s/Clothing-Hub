@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header>
+        <!-- <img src="logo.png" alt="Logo" class="logo"> -->
+        <nav>
+            <ul>
+                <li><a href="shopping[1].html">Home</a></li>
+                <li><a href="MEN.HTML">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="addcart.html">Cart</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile">
+            <div class="profile-header">
+                <img src="Images/Home/th.jpg" alt="Profile Picture" class="profile-picture">
+                <div class="profile-info">
+                    <h2>Shri collection</h2>
+                    <p>Email: user@gmail.com</p>
+                    <p>Member since: January 2024</p>
+                </div>
+            </div>
+
+            <div class="favorites">
+                <h3>Favorite Items</h3>
+                <ul>
+                    <li>
+                        Elegant Shirt - ₹599
+                        <span class="status">Status: Shipping</span>
+                        <button class="btn">Remove</button>
+                    </li>
+                    <li>
+                        Stylish Jacket - ₹499
+                        <span class="status">Status: Shipping</span>
+                        <button class="btn">Remove</button>
+                    </li>
+                    <li>
+                        Kurta Pink - ₹799
+                        <span class="status">Status: Delivered</span>
+                        
+                    </li>
+                </ul>
+            </div>
+
+            <div class="recent-orders">
+                <h3>Recent Orders</h3>
+                <ul>
+                    <li>Order 125 - Date: 2024-08-25 - Status: Shipped</li>
+                    <li>Order 344 - Date: 2024-08-20 - Status: Delivered</li>
+                    <li>Order 43 - Date: 2024-08-15 - Status: Processing</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.querySelectorAll('.btn').forEach(function(button) {
+            button.addEventListener('click', function() {
+                let item = button.closest('li');
+                item.style.display = 'none';
+            });
+        });
+    </script>
+</body>
+</html>

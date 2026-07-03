@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #f8d8e4, #ffbae6);
+            color: #fff;
+            text-align: center;
+            overflow: hidden; /* Ensures that the confetti stays within the viewport */
+        }
+
+        .thank-you-container {
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .thank-you-message h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            color: #ff66b2;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .thank-you-message p {
+            font-size: 1.2em;
+            margin: 10px 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            font-size: 1.2em;
+            color: #fff;
+            background-color: #ff66b2;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #ff3399;
+            transform: scale(1.1);
+        }
+
+        .thank-you-message p:last-child {
+            color: #777;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="thank-you-container">
+        <div class="thank-you-message">
+            <h1>Thank You!</h1>
+            <p>Your purchase has been completed successfully.</p>
+            <p>Your order will be delivered within 3 days.</p>
+            <button class="btn" onclick="butt()">Return to Home</button>
+        </div>
+    </div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+        // Confetti effect function
+        function launchConfetti() {
+            confetti({
+                particleCount: 150,      // Number of confetti pieces
+                spread: 90,              // Spread angle
+                origin: { y: 0.6 },      // Start from 60% of the screen height
+                colors: ['#ff66b2', '#ff3399', '#ffbae6', '#f8d8e4'], // Confetti colors
+                shapes: ['circle', 'square'], // Confetti shapes
+                gravity: 0.5,            // Confetti speed
+            });
+        }
+
+        // Trigger confetti animation when the page loads
+        window.onload = function() {
+            launchConfetti();
+        };
+
+        // Redirect to home page
+        function butt() {
+            window.location.href = "shopping[1].html";
+        }
+    </script>
+</body>
+</html>

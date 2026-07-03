@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Clothing - Your Shop Name</title>
+
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Header */
+        #header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: linear-gradient(45deg, #ff1493, #ff69b4); /* Pink gradient */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        #header .logo {
+            width: 150px;
+        }
+
+        .nav {
+            display: flex;
+        }
+
+        .nav li {
+            list-style: none;
+            margin: 0 20px;
+        }
+
+        .nav li a {
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            color: #fff;
+            transition: color 0.3s ease;
+        }
+
+        .nav li a:hover {
+            color: #ff69b4;
+        }
+
+        /* Product Details Section */
+        #prodetails {
+            display: flex;
+            margin-top: 40px;
+            padding: 40px;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        #prodetails .single-pro-image {
+            width: 50%;
+            position: relative;
+        }
+
+        #prodetails .single-pro-image img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        #prodetails .single-pro-image img:hover {
+            transform: scale(1.05);
+        }
+
+        .small-img-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+        }
+
+        .small-img-col img {
+            width: 100%;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .small-img-col img:hover {
+            opacity: 0.7;
+        }
+
+        /* Product Details */
+        .single-pro-details {
+            width: 50%;
+        }
+
+        .single-pro-details h2, .single-pro-details h3 {
+            margin-bottom: 20px;
+            color: #ff1493;
+        }
+
+        .single-pro-details select, .single-pro-details input {
+            padding: 10px;
+            margin-bottom: 20px;
+            width: 50%;
+            font-size: 16px;
+        }
+
+        .single-pro-details button {
+            background: #ff1493;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .single-pro-details button:hover {
+            background: #ff69b4;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #f7f7f7;
+            padding: 20px;
+            text-align: center;
+            color: #777;
+        }
+
+        /* Product Grid Section */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 40px 0;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .product-card h2 {
+            margin-top: 20px;
+            color: #ff1493;
+        }
+
+        .product-card button {
+            background: #ff1493;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .product-card button:hover {
+            background: #ff69b4;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header id="header">
+        <a href="#"><img src="logo.png" class="logo" alt="Shop Logo"></a>
+        <nav>
+            <ul class="nav">
+                <li><a href="shopping[1].html">Home</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Add Cart</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Product Details Section -->
+    <section id="prodetails">
+        <div class="single-pro-image">
+            <img src="Images/Men/w6.jpg" id="mainImage" alt="Main Product Image">
+            <div class="small-img-group">
+                <div class="small-img-col">
+                    <img src="Images/Men/w5.jpg" class="sm-img" alt="Image 1" onclick="changeImage(this)">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/w7.jpg" class="sm-img" alt="Image 2" onclick="changeImage(this)">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/w9.jpg" class="sm-img" alt="Image 3" onclick="changeImage(this)">
+                </div>
+                <div class="small-img-col">
+                    <img src="Images/Men/w4.jpg" class="sm-img" alt="Image 4" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+        <div class="single-pro-details">
+            <h3>Men's Fashion T-Shirt</h3>
+            <h2>White T-Shirt</h2><br>
+            <h2 id="price">499/-</h2>
+            <select id="sizeSelect">
+                <option>Select Size</option>
+                <option>Small</option>
+                <option>Medium</option>
+                <option>Large</option>
+                <option>XL</option>
+                <option>XXL</option>
+            </select>
+            <br>
+            <label for="quantity">Quantity:</label><br>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" onchange="updatePrice()">
+            <button onclick="addToCart()">Buy Now</button>
+            <h4>Product Details</h4>
+            <span>Originally worn exclusively by men, the shirt has evolved into a versatile piece worn by people across the world...</span>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="product-grid">
+        <div class="product-card">
+            <img src="Images/Men/w6.jpg" alt="Product 1">
+            <h2>Light Blue Shirt</h2>
+            <p>799/-</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Images/Men/n2.jpg" alt="Product 2">
+            <h2>Grey Shirt</h2>
+            <p>399/-</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Images/Men/n3.jpg" alt="Product 3">
+            <h2>White Shirt</h2>
+            <p>599/-</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Your Shop Name. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Change the main product image when clicking on a thumbnail
+        function changeImage(element) {
+            document.getElementById('mainImage').src = element.src;
+        }
+
+        // Update price when quantity changes
+        function updatePrice() {
+            let quantity = document.getElementById('quantity').value;
+            let price = 499;
+            let totalPrice = price * quantity;
+            document.getElementById('price').innerText = `${totalPrice}/-`;
+        }
+
+        // Simulate adding product to cart
+        function addToCart() {
+            const product = {
+                name: 'Men\'s White T-Shirt',
+                price: 499,
+                quantity: document.getElementById('quantity').value,
+                totalPrice: document.getElementById('price').innerText
+            };
+
+            // Check if cart exists, otherwise create it
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+            // Add the product to cart
+            cart.push(product);
+
+            // Save the updated cart to localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            alert('Item added to cart!');
+        }
+    </script>
+</body>
+</html>

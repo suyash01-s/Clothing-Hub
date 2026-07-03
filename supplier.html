@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplier Information Form</title>
+    <style>
+        /* Reset default styles */
+        body, h1, p, form {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Full-screen background */
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #f9a8d4, #ec4899);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Form container styling */
+        .form-container {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            width: 90%;
+            max-width: 600px;
+            animation: slideIn 1s ease-in-out;
+        }
+
+        /* Heading styling */
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #ec4899;
+            text-align: center;
+            font-weight: bold;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Form group styling */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #ec4899;
+            box-shadow: 0 0 8px rgba(236, 72, 153, 0.5);
+            outline: none;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        /* Submit button styling */
+        .submit-btn {
+            background: #ec4899;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 14px;
+            font-size: 18px;
+            width: 100%;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .submit-btn:hover {
+            background: #db2777;
+            transform: scale(1.05);
+        }
+
+        .submit-btn:active {
+            transform: scale(1);
+        }
+
+        /* Link styling */
+        .login-link {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .login-link a {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animation for form container */
+        @keyframes slideIn {
+            0% {
+                transform: translateY(-30px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.querySelector('form');
+            
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const supplierName = document.getElementById('supplier-name').value.trim();
+                const contactPerson = document.getElementById('contact-person').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const productName = document.getElementById('product-name').value.trim();
+                const productQuantity = document.getElementById('product-quantity').value.trim();
+                
+                // Validate that all fields are filled
+                if (!supplierName || !contactPerson || !email || !phone || !productName || !productQuantity) {
+                    alert('Please fill in all fields.');
+                    return;
+                }
+
+                // Submit the form data (can be connected to a server)
+                alert('Form submitted successfully!');
+                
+                form.reset();
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Supplier Information Form</h1>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="supplier-name">Supplier Name</label>
+                <input type="text" id="supplier-name" name="supplier-name" placeholder="Enter Supplier Name" required>
+            </div>
+            <div class="form-group">
+                <label for="contact-person">Contact Person</label>
+                <input type="text" id="contact-person" name="contact-person" placeholder="Enter Contact Person's Name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter Supplier's Email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter Supplier's Phone Number" required>
+            </div>
+            <div class="form-group">
+                <label for="product-name">Product Name</label>
+                <textarea id="product-name" name="product-name" rows="4" placeholder="Enter Product Name" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="product-quantity">Product Quantity</label>
+                <input type="text" id="product-quantity" name="product-quantity" placeholder="Enter Product Quantity" required>
+            </div>
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

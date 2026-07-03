@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Receipt</title>
+    <style>
+        /* General Body Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7e6f2; /* Light pink background */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Receipt Container */
+        .receipt-container {
+            width: 90%;
+            max-width: 800px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1s ease-out;
+        }
+
+        /* Header */
+        .receipt-header {
+            text-align: center;
+            border-bottom: 2px solid #f2c1d1; /* Light pink border */
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .receipt-header h1 {
+            margin: 0;
+            color: #ff66b2; /* Pink color for the title */
+            font-size: 28px;
+        }
+
+        .receipt-header p {
+            color: #999;
+            font-size: 16px;
+        }
+
+        /* Section Titles */
+        h2 {
+            color: #ff66b2;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        /* Store Info Section */
+        .store-info, .order-info, .items, .total {
+            margin-bottom: 20px;
+        }
+
+        /* Table Styles */
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            border: 1px solid #f2c1d1; /* Light pink borders */
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #ffe6f2; /* Light pink background for headers */
+        }
+
+        /* Footer */
+        .receipt-footer {
+            text-align: center;
+            border-top: 2px solid #f2c1d1;
+            padding-top: 10px;
+            margin-top: 20px;
+        }
+
+        .receipt-footer p {
+            margin: 5px 0;
+            color: #999;
+        }
+
+        /* Button Styles */
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            font-size: 16px;
+            color: #fff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background-color: #ff66b2;
+        }
+
+        .btn-primary:hover {
+            background-color: #ff3385; /* Darker pink on hover */
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background-color: #ff80b3;
+        }
+
+        .btn-secondary:hover {
+            background-color: #ff4d94;
+            transform: scale(1.05);
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="receipt-container">
+        <header class="receipt-header">
+            <h1>Receipt</h1>
+            <p>Thank you for shopping with us!</p>
+        </header>
+        <section class="store-info">
+            <h2>Shop Information</h2>
+            <p><strong>Store Name:</strong> Fashion</p>
+            <p><strong>Address:</strong> Saat Rasta</p>
+            <p><strong>Phone:</strong> 7843050773</p>
+            <p><strong>Email:</strong> fashion@gmail.com</p>
+        </section>
+        <section class="order-info">
+            <h2>Order Summary</h2>
+            <p><strong>Order Number:</strong> 126</p>
+            <p><strong>Date:</strong> March 31, 2025</p>
+        </section>
+        <section class="items">
+            <h2>Items Purchased</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Elegant T-shirt</td>
+                        <td>1</td>
+                        <td>&#8377;599/-</td>
+                        <td>&#8377;599/-</td>
+                    </tr>
+                    <tr>
+                        <td>Green Printed T-shirt</td>
+                        <td>2</td>
+                        <td>&#8377;499/-</td>
+                        <td>&#8377;998/-</td>
+                    </tr>
+                    <tr>
+                        <td>Elegant Dress</td>
+                        <td>1</td>
+                        <td>&#8377;599/-</td>
+                        <td>&#8377;599/-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="total">
+            <h2>Total Amount</h2>
+            <p><strong>Subtotal:</strong> 2196/-</p>
+            <p><strong>Tax (8%):</strong> 175.68/-</p>
+            <p><strong>Total:</strong> 2371/-</p>
+        </section>
+
+        <!-- Payment Buttons -->
+        <div class="button-container">
+            <button class="btn btn-primary" onclick="on()">Online Payment</button>
+            <button class="btn btn-secondary" onclick="hk()">Cash on Delivery</button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="receipt-footer">
+            <p>If you have any questions, please contact us at support@fashion.com</p>
+            <p>We hope you enjoy your purchase!</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript Functions -->
+    <script>
+        function on() {
+            window.location.href = "payment.html"; // Redirect to online payment page
+        }
+
+        function hk() {
+            window.location.href = "thank.html"; // Redirect to thank you page
+        }
+    </script>
+</body>
+</html>
