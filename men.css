@@ -1,247 +1,45 @@
+@import url('styles.css');
+
 body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  margin: 0;
-  padding: 0;
-  background: #fafafa; /* Light background color */
-}
-  
-  
-  /* Button styles */
-  button {
-    background-color: rgb(255, 105, 180); /* Pink background */
-    border: none;
-    color: white;
-    padding: 10px 20px;
-    font-family: Arial, sans-serif;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: background-color 0.3s, transform 0.3s;
-  }
-  
-  button:hover {
-    background-color: rgb(255, 20, 147); /* Deeper pink on hover */
-    transform: scale(1.05); /* Slightly zoom in */
-  }
-  
-  button a {
-    color: white;
-    text-decoration: none;
-  }
-  
-  /* Footer styles */
-  .footer {
-    background-color: #333;
-    color: #fff;
-    padding: 20px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-    border-top: 4px solid rgb(255, 105, 180); /* Pink accent color on top border */
-  }
-  
-  .footer::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(255, 255, 255, 0.1);
-    z-index: 0;
-    transition: opacity 0.3s;
-  }
-  
-  .footer:hover::before {
-    opacity: 0.3; /* Lighten background on hover */
-  }
-  
-  .footer-content {
-    max-width: 900px;
-    margin: 0 auto;
-    position: relative;
-    z-index: 1;
-  }
-  
-  .footer-links {
-    margin-bottom: 10px;
-  }
-  
-  .footer-links a {
-    color: #fff;
-    text-decoration: none;
-    margin: 0 15px;
-    font-size: 14px;
-    transition: color 0.3s, text-decoration 0.3s;
-  }
-  
-  .footer-links a:hover {
-    color: rgb(255, 105, 180); /* Pink color on hover */
-    text-decoration: underline; /* Underline on hover */
-  }
-  
-  .footer-info {
-    font-size: 12px;
-  }
-  
-  .footer-info p {
-    margin: 5px 0;
-  }
-  
-  .footer-info a {
-    color: rgb(255, 105, 180); /* Pink color for links */
-    text-decoration: none;
-    transition: color 0.3s, text-decoration 0.3s;
-  }
-  
-  .footer-info a:hover {
-    color: #fff; /* Change to white on hover */
-    text-decoration: underline; /* Underline on hover */
-  }
-  
-  /* General text alignment */
-  .h {
-    text-align: center;
-    color: rgb(197, 52, 101); /* Header color matching the navigation */
-    margin-bottom: 20px;
-  }
- 
-
-/* General Styles */
-.products {
-    padding: 2em;
+  background: linear-gradient(135deg, #fffafc 0%, #fff2f8 100%);
 }
 
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-gap: 20px;
+.h {
+  text-align: center;
+  color: var(--pink-dark);
+  padding: 24px 16px 8px;
+  font-size: 2rem;
 }
 
-/* Product Styling */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 0 20px 40px;
+  align-items: stretch;
+}
+
 .product {
-    background-color: #e9dfdf;
-    padding: 1em;
-    border: 1px solid #ddd;
-    margin: 10px;
-    border-radius: 8px; /* Rounded corners */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-    transition: transform 0.3s, box-shadow 0.3s; /* Smooth transition */
-}
-
-.product:hover {
-    transform: scale(1.05); /* Slight zoom on hover */
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* More pronounced shadow */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
 }
 
 .product img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 8px; /* Match the image with product border radius */
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  margin-bottom: 12px;
 }
 
-.product h3 {
-    font-size: 18px;
-    margin: 0;
-}
+.product h3, .product h2, .product p { margin-bottom: 6px; }
+.product h2 { color: var(--pink-dark); }
+.product button { margin-top: 8px; }
 
-.product p {
-    font-size: 16px;
-    margin: 0;
-}
-
-/* Main Container */
-main {
-    display: flex;
-    margin-left: 20px;
-}
-
-/* Product Details */
-#prodetails {
-    display: flex;
-    margin-top: 20px;
-}
-
-#prodetails .single-pro-image {
-    width: 50%;
-    margin-right: 50px;
-    padding-top: 50px;
-}
-
-#prodetails .single-pro-image h3 {
-    padding: 40px 0 20px 0;
-    margin: 0;
-}
-
-#prodetails .single-pro-image h2 {
-    font-size: 26px;
-    margin: 0;
-}
-
-#prodetails .single-pro-image select {
-    display: block;
-    padding: 5px 10px;
-    margin-bottom: 10px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    transition: border-color 0.3s;
-}
-
-#prodetails .single-pro-image select:focus {
-    border-color: #ff69b4; /* Pink border on focus */
-}
-
-#prodetails .single-pro-image input {
-    width: 50px;
-    height: 47px;
-    font-size: 16px;
-    padding-left: 10px;
-    margin-right: 10px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    transition: border-color 0.3s;
-}
-
-#prodetails .single-pro-image input:focus {
-    border-color: #ff69b4; /* Pink border on focus */
-}
-
-#prodetails .single-pro-image button {
-    background: rgb(0, 255, 115); /* Lime green */
-    color: red;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 4px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: background 0.3s, color 0.3s;
-}
-
-#prodetails .single-pro-image button:hover {
-    background: rgb(0, 200, 85); /* Darker green on hover */
-    color: #fff; /* White text on hover */
-}
-
-#p {
-    margin-right: 50px;
-}
-
-/* Small Image Group */
-.small-img-group {
-    display: flex;
-    justify-content: space-between;
-}
-
-.small-img-col {
-    flex-basis: 24%;
-    cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s; /* Smooth transition */
-}
-
-.small-img-col:hover {
-    transform: scale(1.05); /* Slight zoom on hover */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow on hover */
-}
