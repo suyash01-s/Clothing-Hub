@@ -31,7 +31,6 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-}
   padding: 16px;
   background: var(--card);
   border: 1px solid var(--border);
